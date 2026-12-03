@@ -8,6 +8,20 @@ You can use GitHub Pages to showcase open source projects, host a blog, or even 
 
 In this guide, you'll create a user site at `<username>.github.io`.
 
+## kfr_pooled_pooled_p25- Bronx:
+
+Summary Statistics for kfr_pooled_pooled_p25- Bronx:
+
+|---|---|
+| count | 328.0000 |
+| mean  |  0.4049  |
+| std   |  0.0598  |
+| min   |  0.2893  |
+| 25%   |  0.3635  |
+| 50%   |  0.3900  |
+| 75%   |  0.4302  |
+| max   |  0.6208  |
+
 ## Creating your website
 
 1. In the upper-right corner of any page, select <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-plus" aria-label="Create something new" role="img"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg>, then click **New repository**.
